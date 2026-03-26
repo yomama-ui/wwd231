@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indio Chamber of Commerce | Home</title>
+  <meta name="description" content="Home page for the Indio Chamber of Commerce with local events, weather, and member spotlights.">
+  <meta name="author" content="Ethan Gonzalez">
+  <link rel="stylesheet" href="styles/chamber.css">
+  <script src="scripts/home.js" type="module" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/chamber-logo.webp" alt="Indio Chamber of Commerce logo" width="80" height="80">
+      <div>
+        <h1>Indio Chamber of Commerce</h1>
+        <p>Connecting Business and Community</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Toggle navigation"></button>
+
+    <nav class="navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="directory.html">Directory</a>
+      <a href="join.html">Join</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/hero.webp" alt="View of Indio, California" width="1200" height="600">
+      <a class="cta" href="join.html">Join the Chamber</a>
+    </section>
+
+    <section class="home-grid">
+      <section class="card">
+        <h2>Current Events</h2>
+        <div class="content">
+          <h3>Business Networking Night</h3>
+          <p>Join local business owners and community leaders this Thursday at 6:00 PM for networking, refreshments, and updates from the chamber.</p>
+          <p>Location: Indio Community Center</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Weather</h2>
+        <div class="content">
+          <p><strong>Current Temperature:</strong> <span id="current-temp">Loading...</span></p>
+          <p><strong>Description:</strong> <span id="weather-desc">Loading...</span></p>
+          <h3>3-Day Forecast</h3>
+          <ul id="forecast"></ul>
+        </div>
+      </section>
+
+      <section class="card spotlight-section">
+        <h2>Company Spotlights</h2>
+        <div class="content spotlight-container" id="spotlights"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Indio Chamber of Commerce | Ethan Gonzalez | WDD 231</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

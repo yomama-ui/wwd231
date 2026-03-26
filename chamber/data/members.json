@@ -1,0 +1,36 @@
+{
+  "members": [
+    {
+      "name": "Desert Bloom Cafe",
+      "address": "123 Oasis Ave, Indio, CA",
+      "phone": "(760) 555-1001",
+      "website": "https://desertbloomcafe.com",
+      "image": "images/biz1.webp",
+      "membership": "Gold"
+    },
+    {
+      "name": "Valley Tech Solutions",
+      "address": "456 Monroe St, Indio, CA",
+      "phone": "(760) 555-1002",
+      "website": "https://valleytechsolutions.com",
+      "image": "images/biz2.webp",
+      "membership": "Silver"
+    },
+    {
+      "name": "Golden Date Market",
+      "address": "789 Jackson St, Indio, CA",
+      "phone": "(760) 555-1003",
+      "website": "https://goldendatemarket.com",
+      "image": "images/biz3.webp",
+      "membership": "Gold"
+    },
+    {
+      "name": "Sunrise Fitness Studio",
+      "address": "321 Palm Dr, Indio, CA",
+      "phone": "(760) 555-1004",
+      "website": "https://sunrisefitnessstudio.com",
+      "image": "images/biz4.webp",
+      "membership": "Bronze"
+    }
+  ]
+}
