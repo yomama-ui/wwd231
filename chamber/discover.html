@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indio Chamber of Commerce | Discover</title>
+  <meta name="description" content="Discover Indio, California with local attractions, area information, and visitor highlights.">
+  <meta name="author" content="Ethan Gonzalez">
+  <link rel="stylesheet" href="styles/chamber.css">
+  <script src="scripts/discover.js" type="module" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/chamber-logo.webp" alt="Indio Chamber of Commerce logo" width="80" height="80">
+      <div>
+        <h1>Indio Chamber of Commerce</h1>
+        <p>Connecting Business and Community</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Toggle navigation"></button>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="discover.html" class="active">Discover</a>
+      <a href="directory.html">Directory</a>
+      <a href="join.html">Join</a>
+    </nav>
+  </header>
+
+  <main class="discover-main">
+    <section class="visit-message card">
+      <h2>Visitor Message</h2>
+      <div class="content">
+        <p id="visit-message">Welcome! Let us know if you have any questions.</p>
+      </div>
+    </section>
+
+    <section class="discover-intro card">
+      <h2>Discover Indio</h2>
+      <div class="content">
+        <p>
+          Indio, California is known for its desert beauty, growing business community,
+          local history, and entertainment destinations. Explore some of the area’s
+          points of interest and learn more about what makes the city appealing to
+          residents, visitors, and future chamber members.
+        </p>
+      </div>
+    </section>
+
+    <section class="discover-grid" id="discover-grid"></section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Indio Chamber of Commerce | Ethan Gonzalez | WDD 231</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
